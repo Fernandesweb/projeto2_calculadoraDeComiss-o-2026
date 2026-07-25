@@ -10,7 +10,7 @@ const resultado = document.getElementById('resultado')
 
 const salario = valor.value *0.08
 
-resultado.textContent = `${nome.value}, o valor das suas vendas é: ${valor.value} e seu salario é: ${salario}`
+resultado.textContent = `${nome.value}, o valor das suas vendas é: ${Number(valor.value).toFixed(2)} e seu salario é: ${Number(salario).toFixed(2)}`
 
 }
 
