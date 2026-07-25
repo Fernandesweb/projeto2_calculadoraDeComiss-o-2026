@@ -1,1 +1,5 @@
-# projeto2_calculadoraDeComiss-o-2026
+# Calculadora De Comissão
+
+Aula: 02
+Data: 25/2026
+Autor: João Gabriel
